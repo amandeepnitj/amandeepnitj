@@ -30,7 +30,6 @@ I’m passionate about building scalable data pipelines and turning raw data int
 
 ## 📬 Let’s Connect
 - [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amandeep-singh-a6940a123/)
-- [![Portfolio](https://img.shields.io/badge/Portfolio-FF5733?style=flat&logo=briefcase&logoColor=white)](https://amandeepnitj.github.io/Amandeep_s_portfolio/)
 - **Email**: amandeepsingh.mann13@gmail.com
 
 *“Data is the new oil, and I’m here to refine it!”* 🚀
